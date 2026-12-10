@@ -290,7 +290,7 @@ function generatePlan(answers, details) {
   if (anyUnassigned) {
     roleBlocks.push({ type: "p", text: "Roles marked 'Not yet assigned' must be filled in before this plan is approved. Do not leave a response role empty during an incident." });
   }
-  if (a("ir2") !== "yes") {
+  if (a("ir2") !== "yes" && !names.lead && !names.deputy1 && !names.deputy2) {
     roleBlocks.push({ type: "p", text: "Note from the assessment: no incident lead or deputies have been named yet. Name them and put the rota where the duty team can see it." });
   }
   roleBlocks.push({ type: "p", text: "Decision authority: the incident manager, with senior management, can isolate a system, shut down a service, reset privileged credentials, or call in outside help. Those decisions are recorded with the time they were made." });
@@ -429,11 +429,11 @@ function planToHtml(plan) {
       else if (b.type === "ul") { html += "<ul>"; b.items.forEach(function (it) { html += "<li>" + escapeHtml(it) + "</li>"; }); html += "</ul>"; }
       else if (b.type === "ol") { html += "<ol>"; b.items.forEach(function (it) { html += "<li>" + escapeHtml(it) + "</li>"; }); html += "</ol>"; }
       else if (b.type === "table") {
-        html += "<table class=\"plan-table\"><thead><tr>";
+        html += "<div class=\"table-wrap\"><table class=\"plan-table\"><thead><tr>";
         b.headers.forEach(function (h) { html += "<th>" + escapeHtml(h) + "</th>"; });
         html += "</tr></thead><tbody>";
         b.rows.forEach(function (r) { html += "<tr>"; r.forEach(function (c) { html += "<td>" + escapeHtml(c) + "</td>"; }); html += "</tr>"; });
-        html += "</tbody></table>";
+        html += "</tbody></table></div>";
       }
     });
   });
