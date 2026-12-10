@@ -264,7 +264,7 @@ if (typeof document !== "undefined") {
         var html = "<ol>";
         plan.forEach(function (item, i) {
           var pillarName = PILLARS.filter(function (p) { return p.id === item.pillar; })[0].short;
-          html += '<li><p><strong>' + (i + 1) + '. ' + item.text + '</strong> ' +
+          html += '<li><p><strong>' + item.text + '</strong> ' +
             '<span class="status">(' + item.status + ', ' + pillarName + ')</span></p>' +
             '<p>' + item.action + '</p>' +
             '<p>Guidance: <a href="' + item.link.url + '" target="_blank" rel="noopener">' + item.link.label + '</a></p></li>';
