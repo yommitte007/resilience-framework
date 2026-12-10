@@ -18,7 +18,7 @@
 <section class="intro">
 <h2>What this is</h2>
 <p>This is a self-assessment for airports, air navigation service providers, transport hubs, and other operators of critical infrastructure. It is built around one idea: resilience comes from four things working together, not from any one of them alone.</p>
-<p>The four pillars are <strong>aviation operational systems</strong>, <strong>cybersecurity controls</strong>, <strong>monitoring and visibility</strong>, and <strong>incident response</strong>. Answer 24 questions, one set for each pillar, and you get a score out of 100, a score for each pillar, and a prioritised action plan that tells you what to fix first.</p>
+<p>The four pillars are <strong>aviation operational systems</strong>, <strong>cybersecurity controls</strong>, <strong>monitoring and visibility</strong>, and <strong>incident response</strong>. Answer 24 questions, one set for each pillar, and you get a score out of 100, a score for each pillar, and a prioritised action plan that tells you what to fix first. When you have your results, you can turn them into a written incident response plan, tailored to your answers, to read on the page or download.</p>
 <p>The framework draws on established guidance: the NIST Cybersecurity Framework 2.0, NIST SP 800-160 on cyber resiliency, NIST SP 800-61 on incident handling, the NCSC Cyber Assessment Framework, CISA guidance for critical infrastructure, ICAO aviation cybersecurity guidance, and UK CAA guidance for airports. Links to the official guidance are given with every action.</p>
 </section>
 
@@ -109,6 +109,46 @@
 <h3>Your action plan</h3>
 <p>Listed in order of impact: the items that are not in place come first, then the items that are only partly in place. Each one has a practical next step and a link to the official guidance behind it.</p>
 <div id="action-list"></div>
+
+<div id="plan-builder" class="no-print">
+<h3>Turn your results into an incident response plan</h3>
+<p>Fill in what you can. Everything is optional, and nothing leaves your browser. The plan uses your answers: anything not in place appears as a gap to fix, and any role you leave blank is marked as not yet assigned rather than filled in with a guess.</p>
+<div class="plan-form">
+<label>Organisation name<input type="text" id="plan-org" autocomplete="off"></label>
+<label>Incident lead<input type="text" id="plan-lead" autocomplete="off"></label>
+<label>Deputy incident lead 1<input type="text" id="plan-deputy1" autocomplete="off"></label>
+<label>Deputy incident lead 2<input type="text" id="plan-deputy2" autocomplete="off"></label>
+<label>Technical manager<input type="text" id="plan-tech" autocomplete="off"></label>
+<label>Communications manager<input type="text" id="plan-comms" autocomplete="off"></label>
+</div>
+<h4>Key contacts</h4>
+<p>Add the people and services to call during an incident. Include a phone number that works if email is down.</p>
+<div class="contact-row">
+<label>Name<input type="text" class="c-name" autocomplete="off"></label>
+<label>Role<input type="text" class="c-role" autocomplete="off"></label>
+<label>Phone<input type="tel" class="c-phone" autocomplete="off"></label>
+</div>
+<div class="contact-row">
+<label>Name<input type="text" class="c-name" autocomplete="off"></label>
+<label>Role<input type="text" class="c-role" autocomplete="off"></label>
+<label>Phone<input type="tel" class="c-phone" autocomplete="off"></label>
+</div>
+<div class="contact-row">
+<label>Name<input type="text" class="c-name" autocomplete="off"></label>
+<label>Role<input type="text" class="c-role" autocomplete="off"></label>
+<label>Phone<input type="tel" class="c-phone" autocomplete="off"></label>
+</div>
+<div class="contact-row">
+<label>Name<input type="text" class="c-name" autocomplete="off"></label>
+<label>Role<input type="text" class="c-role" autocomplete="off"></label>
+<label>Phone<input type="tel" class="c-phone" autocomplete="off"></label>
+</div>
+<div class="actions">
+<button type="button" id="generate-plan">Generate my incident response plan</button>
+<button type="button" id="download-plan" class="secondary" hidden>Download plan (.md)</button>
+</div>
+</div>
+<div id="plan-output" hidden></div>
 <button type="button" id="print-results">Print my results</button>
 </section>
 
@@ -132,6 +172,7 @@
 <li><a href="https://www.ncsc.gov.uk/collection/cyber-assessment-framework" target="_blank" rel="noopener">NCSC Cyber Assessment Framework, version 4.0</a> (August 2025): four objectives, A to D, and 14 principles for organisations running essential functions.</li>
 <li><a href="https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience" target="_blank" rel="noopener">CISA, Critical Infrastructure Security and Resilience</a>, including the CI Fortify guidance on isolation and recovery for operators.</li>
 <li><a href="https://www.icao.int/aviation-cybersecurity/guidance-material" target="_blank" rel="noopener">ICAO Aviation Cybersecurity Guidance Material</a>, including Annex 17 Standard 4.9.1, the Aviation Security Manual (Doc 8973) and the Air Traffic Management Security Manual (Doc 9985).</li>
+<li><a href="https://www.cisa.gov/resources-tools/resources/incident-response-plan-irp-basics" target="_blank" rel="noopener">CISA, Incident Response Plan (IRP) Basics</a> (1 February 2024): what a written plan is, the three roles (incident manager, technical manager, communications manager), and what to do before, during, and after an incident.</li>
 <li><a href="https://www.caa.co.uk/data-and-publications/publications/documents/content/cap1244/" target="_blank" rel="noopener">UK CAA CAP1244, Guidance for UK airports</a> (2014): principles for dealing with disruption, including collaboration, contingency planning, communication, and practising procedures.</li>
 </ul>
 </section>
