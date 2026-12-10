@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Infrastructure Resilience Framework - How ready is your critical infrastructure?</title>
+<meta name="description" content="A free self-assessment for airports, air navigation service providers, and critical infrastructure operators. Check your aviation operational systems, cybersecurity controls, monitoring, and incident response against an integrated resilience framework.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header>
+<h1>Infrastructure Resilience Framework</h1>
+<p class="strapline">How ready is your critical infrastructure to keep running when something goes wrong?</p>
+<p>Free, no sign up, nothing sent anywhere. Your answers stay in your browser and are never uploaded.</p>
+</header>
+
+<section class="intro">
+<h2>What this is</h2>
+<p>This is a self-assessment for airports, air navigation service providers, transport hubs, and other operators of critical infrastructure. It is built around one idea: resilience comes from four things working together, not from any one of them alone.</p>
+<p>The four pillars are <strong>aviation operational systems</strong>, <strong>cybersecurity controls</strong>, <strong>monitoring and visibility</strong>, and <strong>incident response</strong>. Answer 24 questions, one set for each pillar, and you get a score out of 100, a score for each pillar, and a prioritised action plan that tells you what to fix first.</p>
+<p>The framework draws on established guidance: the NIST Cybersecurity Framework 2.0, NIST SP 800-160 on cyber resiliency, NIST SP 800-61 on incident handling, the NCSC Cyber Assessment Framework, CISA guidance for critical infrastructure, ICAO aviation cybersecurity guidance, and UK CAA guidance for airports. Links to the official guidance are given with every action.</p>
+</section>
+
+<section class="diagram" aria-label="The framework diagram">
+<h2>How the framework fits together</h2>
+<svg viewBox="0 0 640 340" role="img" aria-label="Diagram: four pillars, aviation operational systems, cybersecurity controls, monitoring and visibility, and incident response, support resilient operations, which lead to three outcomes: see what is happening, spot problems faster, and keep services running.">
+  <rect x="170" y="10" width="300" height="52" rx="8" class="box-top"></rect>
+  <text x="320" y="42" text-anchor="middle" class="svg-title">Resilient operations</text>
+  <line x1="110" y1="130" x2="270" y2="62" class="arrow"></line>
+  <line x1="270" y1="130" x2="310" y2="62" class="arrow"></line>
+  <line x1="370" y1="130" x2="330" y2="62" class="arrow"></line>
+  <line x1="530" y1="130" x2="370" y2="62" class="arrow"></line>
+  <g>
+    <rect x="30" y="130" width="160" height="64" rx="8" class="box-pillar"></rect>
+    <text x="110" y="157" text-anchor="middle" class="svg-label">Aviation operational</text>
+    <text x="110" y="177" text-anchor="middle" class="svg-label">systems</text>
+  </g>
+  <g>
+    <rect x="190" y="130" width="160" height="64" rx="8" class="box-pillar"></rect>
+    <text x="270" y="157" text-anchor="middle" class="svg-label">Cybersecurity</text>
+    <text x="270" y="177" text-anchor="middle" class="svg-label">controls</text>
+  </g>
+  <g>
+    <rect x="350" y="130" width="160" height="64" rx="8" class="box-pillar"></rect>
+    <text x="430" y="157" text-anchor="middle" class="svg-label">Monitoring and</text>
+    <text x="430" y="177" text-anchor="middle" class="svg-label">visibility</text>
+  </g>
+  <g>
+    <rect x="510" y="130" width="160" height="64" rx="8" class="box-pillar"></rect>
+    <text x="590" y="157" text-anchor="middle" class="svg-label">Incident</text>
+    <text x="590" y="177" text-anchor="middle" class="svg-label">response</text>
+  </g>
+  <line x1="320" y1="194" x2="320" y2="226" class="arrow"></line>
+  <g>
+    <rect x="40" y="226" width="180" height="52" rx="8" class="box-outcome"></rect>
+    <text x="130" y="257" text-anchor="middle" class="svg-label">See what is happening</text>
+  </g>
+  <g>
+    <rect x="230" y="226" width="180" height="52" rx="8" class="box-outcome"></rect>
+    <text x="320" y="257" text-anchor="middle" class="svg-label">Spot problems faster</text>
+  </g>
+  <g>
+    <rect x="420" y="226" width="180" height="52" rx="8" class="box-outcome"></rect>
+    <text x="510" y="257" text-anchor="middle" class="svg-label">Keep services running</text>
+  </g>
+  <text x="320" y="312" text-anchor="middle" class="svg-note">The four pillars support each other. A weak pillar limits the whole framework.</text>
+</svg>
+<p>Read the diagram from the bottom up: the four pillars hold up resilient operations, and resilient operations give you visibility, faster identification of problems, and services that keep running.</p>
+</section>
+
+<form id="assessment">
+<section class="pillar" id="pillar-ops">
+<h2>Pillar 1: Aviation operational systems</h2>
+<p class="pillar-desc">The communications, navigation aids, surveillance, and power systems that safe operations depend on, and how they are kept running.</p>
+<div class="questions"></div>
+</section>
+
+<section class="pillar" id="pillar-cyber">
+<h2>Pillar 2: Cybersecurity controls</h2>
+<p class="pillar-desc">The controls that keep operational systems and data safe from attack and misuse.</p>
+<div class="questions"></div>
+</section>
+
+<section class="pillar" id="pillar-monitor">
+<h2>Pillar 3: Monitoring and visibility</h2>
+<p class="pillar-desc">Knowing what is connected, what is happening, and what is failing, in time to act.</p>
+<div class="questions"></div>
+</section>
+
+<section class="pillar" id="pillar-ir">
+<h2>Pillar 4: Incident response</h2>
+<p class="pillar-desc">Being ready to respond, communicate, recover, and learn when something goes wrong.</p>
+<div class="questions"></div>
+</section>
+
+<div class="actions">
+<button type="button" id="show-results">See my results</button>
+<button type="button" id="reset-all" class="secondary">Start again</button>
+</div>
+</form>
+
+<section id="results" hidden>
+<h2>Your results</h2>
+<p class="score-line"><span id="score-number">0 / 100</span> <span id="band-name"></span></p>
+<p id="band-meaning"></p>
+<h3>Score by pillar</h3>
+<div id="pillar-breakdown"></div>
+<h3>Your action plan</h3>
+<p>Listed in order of impact: the items that are not in place come first, then the items that are only partly in place. Each one has a practical next step and a link to the official guidance behind it.</p>
+<div id="action-list"></div>
+<button type="button" id="print-results">Print my results</button>
+</section>
+
+<section class="limits">
+<h2>Honest limits</h2>
+<ul>
+<li>This is a self-assessment, not an audit or a certification. It tells you where to look, it does not prove compliance with any regulation or standard.</li>
+<li>It does not replace a formal risk assessment, a security audit, or the requirements your regulator sets. Use it to start the conversation, then bring in the right specialists.</li>
+<li>Scores are a guide, not a guarantee. A high score does not mean you cannot be disrupted, and a low score does not mean you will be.</li>
+<li>The questions are general. Every organisation has systems and risks this assessment does not cover, so add your own checks for those.</li>
+</ul>
+</section>
+
+<section class="sources">
+<h2>Sources</h2>
+<p>The framework is grounded in the following official guidance:</p>
+<ul>
+<li><a href="https://www.nist.gov/cyberframework" target="_blank" rel="noopener">NIST Cybersecurity Framework 2.0</a> (CSWP 29, February 2024): six functions, Govern, Identify, Protect, Detect, Respond, Recover.</li>
+<li><a href="https://csrc.nist.gov/pubs/sp/800/160/v2/r1/final" target="_blank" rel="noopener">NIST SP 800-160 Vol. 2 Rev. 1, Developing Cyber-Resilient Systems</a> (December 2021): four cyber resiliency goals, Anticipate, Withstand, Recover, Adapt.</li>
+<li><a href="https://www.nist.gov/publications/computer-security-incident-handling-guide" target="_blank" rel="noopener">NIST SP 800-61 Rev. 2, Computer Security Incident Handling Guide</a> (August 2012): the four-phase incident response lifecycle, Preparation, Detection and Analysis, Containment, Eradication and Recovery, Post-Incident Activity.</li>
+<li><a href="https://www.ncsc.gov.uk/collection/cyber-assessment-framework" target="_blank" rel="noopener">NCSC Cyber Assessment Framework, version 4.0</a> (August 2025): four objectives, A to D, and 14 principles for organisations running essential functions.</li>
+<li><a href="https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience" target="_blank" rel="noopener">CISA, Critical Infrastructure Security and Resilience</a>, including the CI Fortify guidance on isolation and recovery for operators.</li>
+<li><a href="https://www.icao.int/aviation-cybersecurity/guidance-material" target="_blank" rel="noopener">ICAO Aviation Cybersecurity Guidance Material</a>, including Annex 17 Standard 4.9.1, the Aviation Security Manual (Doc 8973) and the Air Traffic Management Security Manual (Doc 9985).</li>
+<li><a href="https://www.caa.co.uk/data-and-publications/publications/documents/content/cap1244/" target="_blank" rel="noopener">UK CAA CAP1244, Guidance for UK airports</a> (2014): principles for dealing with disruption, including collaboration, contingency planning, communication, and practising procedures.</li>
+</ul>
+</section>
+
+<footer>
+<p>Built as a free public tool. Nothing you enter leaves your device.</p>
+</footer>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
